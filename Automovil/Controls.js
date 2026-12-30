@@ -44,4 +44,3 @@ class Controls {
     };
   }
 }
-17.09;
